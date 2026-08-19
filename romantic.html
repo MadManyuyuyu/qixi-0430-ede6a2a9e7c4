@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#17102c">
+  <meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+  <meta name="description" content="给卢老师的七夕星河收集计划。">
+  <title>星河收集计划 · 给卢老师</title>
+  <link rel="icon" href="assets/heart.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="page-shell">
+    <div class="noise" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="back-link" href="index.html"><span aria-hidden="true">←</span> 返回邀请</a>
+      <button class="music-toggle" type="button" data-music-toggle aria-pressed="false" aria-label="播放或暂停背景音乐">
+        <span class="music-icon" aria-hidden="true">♫</span><span data-music-label>开启音乐</span>
+      </button>
+    </header>
+
+    <main class="story-main" id="main">
+      <div class="star-field" data-star-field data-star-count="42" aria-hidden="true"></div>
+      <header class="story-intro" data-reveal>
+        <p class="eyebrow">ROUTE 01 · ROMANTIC GAME</p>
+        <h1 class="gradient-text">星河收集计划</h1>
+        <p><span data-recipient>卢老师</span>，七颗星星散落在今晚的银河里。点亮它们，就能打开最后一封信。</p>
+      </header>
+
+      <section aria-label="收集七颗星星">
+        <div class="game-progress">
+          <div class="game-progress-track" aria-hidden="true"><span data-game-bar></span></div>
+          <span class="game-count" data-game-count aria-live="polite">0 / 7</span>
+        </div>
+        <div class="romantic-stage" data-romantic-stage>
+          <div class="star-field" data-star-field data-star-count="25" aria-hidden="true"></div>
+          <button class="collect-star" type="button" style="--left:11%;--top:18%" data-word="遇见" aria-label="收集第一颗星星">★</button>
+          <button class="collect-star" type="button" style="--left:66%;--top:12%" data-word="心动" aria-label="收集第二颗星星">★</button>
+          <button class="collect-star" type="button" style="--left:35%;--top:32%" data-word="陪伴" aria-label="收集第三颗星星">★</button>
+          <button class="collect-star" type="button" style="--left:78%;--top:43%" data-word="理解" aria-label="收集第四颗星星">★</button>
+          <button class="collect-star" type="button" style="--left:17%;--top:56%" data-word="偏爱" aria-label="收集第五颗星星">★</button>
+          <button class="collect-star" type="button" style="--left:54%;--top:67%" data-word="期待" aria-label="收集第六颗星星">★</button>
+          <button class="collect-star" type="button" style="--left:73%;--top:78%" data-word="以后" aria-label="收集第七颗星星">★</button>
+          <div class="word-toast" data-word-toast aria-live="polite">遇见</div>
+        </div>
+      </section>
+
+      <section class="romantic-result" data-romantic-result aria-live="polite">
+        <div class="photo-card">
+          <picture>
+            <source media="(max-width: 720px)" srcset="assets/romantic-720.jpg">
+            <img src="assets/romantic-1440.jpg" alt="小陆和卢老师牵手的合照" width="1440" height="1920">
+          </picture>
+        </div>
+        <article class="letter-card glass-card">
+          <p class="eyebrow">ALL SEVEN STARS FOUND</p>
+          <h2><span data-recipient>卢老师</span>：</h2>
+          <p>从 2022 年 4 月 30 日到今天，日子一页一页翻过。</p>
+          <p>而我最想写在这一页上的，还是简单的一句：七夕快乐。</p>
+          <p>愿以后每一个普通的日子，也都值得我们一起收藏。</p>
+          <p class="signature">——<span data-sender>小陆</span></p>
+          <div class="story-actions">
+            <button class="secondary-button" type="button" data-replay-stars>再看一次星河</button>
+            <button class="secondary-button" type="button" data-copy-link>复制这一页链接</button>
+            <a class="primary-button" href="index.html">体验其他版本</a>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer class="mini-footer">遇见 · 心动 · 陪伴 · 理解 · 偏爱 · 期待 · 以后</footer>
+  </div>
+  <script src="config.js"></script>
+  <script src="common.js"></script>
+  <script src="romantic.js"></script>
+</body>
+</html>

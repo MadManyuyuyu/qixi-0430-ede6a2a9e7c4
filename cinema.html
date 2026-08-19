@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050505">
+  <meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+  <meta name="description" content="从 2022.4.30 开始放映的一部七夕电影。">
+  <title>一部未完待续的电影 · 给卢老师</title>
+  <link rel="icon" href="assets/heart.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="cinema-page">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="page-shell">
+    <div class="noise" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="back-link" href="index.html"><span aria-hidden="true">←</span> 返回邀请</a>
+      <button class="music-toggle" type="button" data-music-toggle aria-pressed="false" aria-label="播放或暂停背景音乐">
+        <span class="music-icon" aria-hidden="true">♫</span><span data-music-label>开启音乐</span>
+      </button>
+    </header>
+
+    <section class="cinema-intro" data-cinema-intro aria-labelledby="cinema-title">
+      <div class="ticket glass-card">
+        <p class="eyebrow">ONE NIGHT ONLY</p>
+        <h1 id="cinema-title" class="gradient-text">未完待续</h1>
+        <p class="muted">主演：小陆 × 卢老师<br>上映日期：2022.04.30</p>
+        <div class="ticket-meta"><span>SEAT 04</span><span>ROW 30</span><span>RATED ♥</span></div>
+        <button class="primary-button" type="button" data-start-film data-start-music>开始放映 <span aria-hidden="true">▶</span></button>
+      </div>
+    </section>
+
+    <main class="film-strip" id="main" data-film-strip>
+      <section class="cinema-slide hero-shot active" data-slide="0" aria-hidden="false">
+        <picture>
+          <source media="(max-width: 720px)" srcset="assets/cinema-720.jpg">
+          <img src="assets/cinema-1440.jpg" alt="小陆和卢老师的汉服合照" width="1440" height="2560">
+        </picture>
+        <div class="cinema-copy">
+          <span class="scene-number">SCENE 01 · 序章</span>
+          <h2>从这一天开始</h2>
+          <p data-type-text="2022 年 4 月 30 日，时间从此多了一个特别的记号。"></p>
+          <div class="cinema-controls"><button class="primary-button" type="button" data-next-slide>下一幕 <span aria-hidden="true">→</span></button></div>
+        </div>
+      </section>
+
+      <section class="cinema-slide walk-shot" data-slide="1" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 720px)" srcset="assets/romantic-720.jpg">
+          <img src="assets/romantic-1440.jpg" alt="小陆和卢老师一起出游的合照" width="1440" height="1920">
+        </picture>
+        <div class="cinema-copy">
+          <span class="scene-number">SCENE 02 · 日常</span>
+          <h2>镜头记录下我们</h2>
+          <p data-type-text="没有宏大的旁白，只是把一起走过的普通日子，慢慢收藏。"></p>
+          <div class="cinema-controls"><button class="primary-button" type="button" data-next-slide>继续放映 <span aria-hidden="true">→</span></button></div>
+        </div>
+      </section>
+
+      <section class="cinema-slide fun-shot" data-slide="2" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 720px)" srcset="assets/fun-720.jpg">
+          <img src="assets/fun-1440.jpg" alt="小陆和卢老师在游乐场的自拍" width="1440" height="1920">
+        </picture>
+        <div class="cinema-copy">
+          <span class="scene-number">SCENE 03 · 今天</span>
+          <h2>故事仍在继续</h2>
+          <p data-type-text="走到今天，最值得期待的画面，依然是下一幕。"></p>
+          <div class="cinema-controls"><button class="primary-button" type="button" data-next-slide>查看片尾彩蛋 <span aria-hidden="true">→</span></button></div>
+        </div>
+      </section>
+
+      <section class="cinema-slide" data-slide="3" aria-hidden="true">
+        <div class="cinema-copy">
+          <span class="scene-number">TO BE CONTINUED</span>
+          <h2>片尾不是结束</h2>
+          <p data-type-text="因为属于小陆和卢老师的故事，还没有写完。"></p>
+          <div class="cinema-controls"><button class="primary-button" type="button" data-show-film-letter>打开最后一封信 <span aria-hidden="true">♥</span></button></div>
+        </div>
+      </section>
+
+      <section class="film-letter" data-film-letter aria-live="polite">
+        <article class="letter-card glass-card">
+          <p class="eyebrow">POST-CREDIT SCENE</p>
+          <h2><span data-recipient>卢老师</span>：</h2>
+          <p>从 2022 年 4 月 30 日到今天，日子一页一页翻过。</p>
+          <p>而我最想写在这一页上的，还是简单的一句：七夕快乐。</p>
+          <p>愿以后每一个普通的日子，也都值得我们一起收藏。</p>
+          <p class="signature">——<span data-sender>小陆</span></p>
+          <div class="story-actions">
+            <button class="secondary-button" type="button" data-replay-film>重新放映</button>
+            <button class="secondary-button" type="button" data-copy-link>复制这一页链接</button>
+            <a class="primary-button" href="index.html">体验其他版本</a>
+          </div>
+        </article>
+      </section>
+      <div class="cinema-progress" aria-hidden="true"><span data-cinema-progress></span></div>
+    </main>
+  </div>
+  <script src="config.js"></script>
+  <script src="common.js"></script>
+  <script src="cinema.js"></script>
+</body>
+</html>
